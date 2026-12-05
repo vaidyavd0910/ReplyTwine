@@ -347,7 +347,7 @@ if (response.data.samples?.length > 0) {
       boxShadow: "none",
     },
     selection: {
-      color: "#f0e9dd",
+      color: "#edc373",
     },
   }}
   value={tone}
@@ -375,7 +375,7 @@ if (response.data.samples?.length > 0) {
       boxShadow: "none",
     },
     selection: {
-      color: "#f0e9dd",
+      color: "#edc373",
     },
   }}
   value={language}
