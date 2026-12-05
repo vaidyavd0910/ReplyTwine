@@ -12,12 +12,7 @@ dotenv.config();
 const app = express();
 const PORT = process.env.PORT || 5000;
 
-const allowedOrigins = [
-  "http://localhost:5173",
-  ...((process.env.FRONTEND_URL || "").split(",").map((origin) => origin.trim())),
-].filter(Boolean);
-
-app.use(cors({ origin: allowedOrigins }));
+app.use(cors({ origin: "http://localhost:5173" }));
 app.use(express.json({ limit: "100kb" }));
 // Multiple WhatsApp screenshot upload configuration
 const upload = multer({
