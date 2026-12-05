@@ -520,6 +520,10 @@ Rules:
 );
 
 
-app.listen(PORT, () => {
-  console.log(`ReplyTwin API running at http://localhost:${PORT}`);
-});
+if (!process.env.VERCEL) {
+  app.listen(PORT, () => {
+    console.log(`ReplyTwin API running at http://localhost:${PORT}`);
+  });
+}
+
+export default app;

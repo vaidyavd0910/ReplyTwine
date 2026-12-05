@@ -1,0 +1,12 @@
+{
+  "version": 2,
+  "installCommand": "npm install && npm --prefix frontend/my-react-app install",
+  "buildCommand": "npm run build",
+  "outputDirectory": "frontend/my-react-app/dist",
+  "rewrites": [
+    {
+      "source": "/(.*)",
+      "destination": "/index.html"
+    }
+  ]
+}
